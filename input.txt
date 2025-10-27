@@ -1,0 +1,2 @@
+Hello Server! This is a test message from Pham Ngoc Duc.
+

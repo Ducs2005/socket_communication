@@ -1,0 +1,18 @@
+Received from client: Hello Server! This is a test message from Pham Ngoc Duc.
+
+
+Client PID: 4721 | Message: Hello Server! This is a test message from Pham Ngoc Duc.
+
+
+Client PID: 4721 | Message: Hello Server! This is a test message from Pham Ngoc Duc.
+
+
+Client PID: 4721 | Message: Hello Server! This is a test message from Pham Ngoc Duc.
+
+
+Client PID: 4988 | Message: Hello Server! This is a test message from Pham Ngoc Duc.
+
+
+Client PID: 4991 | Message: Hello Server! This is a test message from Pham Ngoc Duc.
+
+
